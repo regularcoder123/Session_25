@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Class</title>
+    
+</head>
+<body>
+    <h2>
+        Javascript Class
+    </h2>
+    <p id="">
+        Creating a Student Class
+
+    </p>
+    <p id="student1">
+
+    </p>
+    <p id="student2">
+
+    </p>
+    <script>
+        class Student{
+            constructor(name,year,grade,gender,weight,height)
+            {
+                this.name = name
+                this.year = year
+                this.grade = grade
+                this.gender = gender
+                this.weight = weight
+                this.height = height
+            }
+             age(){
+                var date = new Date().getFullYear()
+                var ageStudent = date - this.year
+                return ageStudent
+            }
+            calculateBmi(){
+                var bmi = this.weight / (this.height * this.height)
+                return bmi
+
+            }
+        }
+    
+        let student1 = new Student('Arnav',2011, 9 ,'Male',30,1.5)
+        document.getElementById("student1").innerHTML = student1.name + ' is ' + student1.age() + " and has a bmi of " + student1.calculateBmi()
+        let student2 = new Student('Justin',2009,11,"Male",60,190)
+        document.getElementById("student2").innerHTML = student2.name + ' is ' + student2.age() + " and has a bmi of " + student2.calculateBmi()
+        
+
+       
+        
+
+    </script>
+    
+</body>
+</html>
